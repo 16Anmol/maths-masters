@@ -1,0 +1,12 @@
+{
+  "name": "mathmaster-courses",
+  "version": "1.0.0",
+  "description": "MathMaster course selling site with Razorpay",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "razorpay": "^2.9.2"
+  }
+}

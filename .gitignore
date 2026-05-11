@@ -1,0 +1,12 @@
+# IMPORTANT: Never commit your real .env file to GitHub!
+.env
+
+# Dependencies
+node_modules/
+
+# Vercel
+.vercel/
+
+# OS files
+.DS_Store
+Thumbs.db
